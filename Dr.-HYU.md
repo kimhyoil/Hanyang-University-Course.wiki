@@ -4,7 +4,7 @@
 ### 환경
 * OS: window 10
 * 언어: Python(3.7.4), JavaScript, html
-* API: 건강보험심사평가원, KaKao map
+* API: 건강보험심사평가원, KaKao map, beautifulsoup
 * Server: Flask
 * DB: postgreSQL
 
